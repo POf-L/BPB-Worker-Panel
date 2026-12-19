@@ -10,7 +10,7 @@
 	},
 	"devDependencies": {
 		"esbuild": "^0.25.2",
-		"glob": "^10.3.10",
+		"glob": "^15.0.9",
 		"html-minifier": "^4.0.0",
 		"javascript-obfuscator": "latest",
 		"terser": "^5.39.0"
